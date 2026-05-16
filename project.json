@@ -1,0 +1,22 @@
+{
+  "overview": "A voice-activated AI assistant web app inspired by Siri. Speak to it via your browser microphone, get intelligent responses powered by OpenAI, and hear answers read back to you — all in a clean, modern interface.",
+  "features": [
+    "Voice input via browser microphone with tap-to-talk",
+    "OpenAI-powered intelligent responses",
+    "Text-to-speech response playback",
+    "Conversation history within session",
+    "Settings panel for OpenAI API key",
+    "Light and dark theme toggle",
+    "Animated Siri-like interface with gradient visuals"
+  ],
+  "category": "tool",
+  "tags": [
+    "ai",
+    "voice-assistant",
+    "openai",
+    "text-to-speech",
+    "speech-recognition",
+    "siri-like"
+  ],
+  "last_updated": "2026-05-16T13:03:49.795Z"
+}
